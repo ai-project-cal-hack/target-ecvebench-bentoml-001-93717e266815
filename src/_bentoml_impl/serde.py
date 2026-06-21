@@ -285,7 +285,7 @@ class PickleSerde(GenericSerde, Serde):
 
 
 ALL_SERDE: t.Mapping[str, type[Serde]] = {
-    s.media_type: s for s in [JSONSerde, PickleSerde, MultipartSerde]
+    s.media_type: s for s in [JSONSerde, MultipartSerde]
 }
 # Special case for application/x-www-form-urlencoded
 ALL_SERDE["application/x-www-form-urlencoded"] = MultipartSerde
